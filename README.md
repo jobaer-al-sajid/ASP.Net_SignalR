@@ -3,10 +3,10 @@
 A real-time chat application built with **ASP.NET Core 9 MVC** and **SignalR**. It allows multiple users to exchange messages instantly without refreshing the page.
 
 ## Features
-- Real-time message communication
-- Multiple user support
-- Instant message broadcasting
-- Simple and user-friendly interface
+- Real-time message communication.
+- Multiple user support.
+- Instant message broadcasting.
+- Simple and user-friendly interface.
 
 ## Technologies Used
 - ASP.NET Core 9 MVC
